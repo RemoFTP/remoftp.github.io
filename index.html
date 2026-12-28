@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RemoFTP — Modern, Zero-Plaintext, Git-Aware FTP / FTPS / SFTP Client for Windows</title>
+  <meta name="description" content="RemoFTP is a free, open-source (MIT) Windows FTP, FTPS, and SFTP desktop client built as a secure modern alternative to FileZilla and WinSCP. Features Windows DPAPI zero-plaintext vault, Git-aware folder-pair sync, 1-click Undo snapshots, TLS/SSH SHA-256 pinning, dual-pane explorer, and zero telemetry." />
+  <meta name="keywords" content="FTP client Windows, SFTP client, FTPS client, modern FileZilla alternative, open source FTP client, WinSCP alternative, secure FTP client, Git FTP deploy, DPAPI password vault, zero plaintext FTP, folder sync FTP, Persian RTL FTP client, RemoFTP" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#080c16" />
+  <link rel="canonical" href="https://remoftp.github.io/" />
+  <link rel="alternate" hreflang="en" href="https://remoftp.github.io/" />
+  <link rel="alternate" hreflang="fa" href="https://remoftp.github.io/#fa" />
+  <link rel="alternate" hreflang="x-default" href="https://remoftp.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="help" type="text/plain" href="llms.txt" title="LLM Summary" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RemoFTP" />
+  <meta property="og:url" content="https://remoftp.github.io/" />
+  <meta property="og:title" content="RemoFTP — Zero-Plaintext, Git-Aware FTP / FTPS / SFTP Client for Windows" />
+  <meta property="og:description" content="Free, open-source (MIT) modern FileZilla alternative with Windows DPAPI encryption, Git-aware folder-pair sync, 1-click rollback snapshots, and zero telemetry." />
+  <meta property="og:image" content="https://remoftp.github.io/assets/banner.png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="RemoFTP modern FTP/FTPS/SFTP desktop client preview" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="RemoFTP — Zero-Plaintext, Git-Aware FTP / FTPS / SFTP Client" />
+  <meta name="twitter:description" content="Open-source (MIT) modern Windows FTP/FTPS/SFTP client with DPAPI vault, Git sync, TLS/SSH pinning, and zero telemetry." />
+  <meta name="twitter:image" content="https://remoftp.github.io/assets/banner.png" />
+
+  <!-- Structured Data (SEO & AI Search / GEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "RemoFTP",
+        "url": "https://remoftp.github.io/",
+        "logo": "https://remoftp.github.io/assets/icon-256.png",
+        "sameAs": [
+          "https://github.com/remoftp/remoftp",
+          "https://remoteam.ir/remoftp.html",
+          "https://nimaebrahimi.ir/projects/remoftp.html"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "RemoFTP",
+        "url": "https://remoftp.github.io/",
+        "inLanguage": ["en", "fa"],
+        "description": "Official website for RemoFTP — open-source, security-first, Git-aware FTP/FTPS/SFTP client for Windows."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "RemoFTP",
+        "alternateName": ["Remo FTP", "رمو اف‌تی‌پی"],
+        "url": "https://remoftp.github.io/",
+        "downloadUrl": "https://github.com/remoftp/remoftp/releases/latest",
+        "installUrl": "https://github.com/remoftp/remoftp/releases/latest",
+        "codeRepository": "https://github.com/remoftp/remoftp",
+        "operatingSystem": "Windows 10, Windows 11 (x64)",
+        "applicationCategory": "DeveloperApplication",
+        "applicationSubCategory": "FTP / FTPS / SFTP Client",
+        "softwareVersion": "1.0.0",
+        "license": "https://opensource.org/licenses/MIT",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "screenshot": [
+          "https://remoftp.github.io/assets/preview-overview.png",
+          "https://remoftp.github.io/assets/preview-security.png",
+          "https://remoftp.github.io/assets/preview-explorer.png"
+        ],
+        "featureList": [
+          "Zero-plaintext Windows DPAPI credential vault",
+          "Git-aware deployment tracking committed vs uncommitted files",
+          "Folder-pair scoped scanning and smart sync",
+          "1-click remote backup snapshots and Undo rollback",
+          "TLSv1.2+ and SSH SHA-256 fingerprint pinning with MITM alerts",
+          "Dual-pane FileZilla-style explorer with safe Live Edit",
+          "Unified text diff against Remote Host and Git HEAD",
+          "Sensitive File Shield blocking .env, private keys, .npmrc, and .tfstate",
+          "Master passphrase lock (scrypt N=32768) with brute-force lockout and auto-lock",
+          "XXE-safe FileZilla sitemanager.xml importer",
+          "Bilingual English (LTR) and Persian (RTL) interface with dark/light themes",
+          "Zero telemetry and MIT open-source license"
+        ],
+        "description": "Zero-plaintext, open-source, Git-aware FTP/FTPS/SFTP desktop client for Windows with folder-pair smart sync, 1-click Undo rollback, and zero telemetry."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is RemoFTP safer than FileZilla for storing FTP passwords?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. FileZilla stores passwords encoded in Base64 XML by default, which is trivially reversible. RemoFTP enforces OS-backed Windows DPAPI encryption via Electron safeStorage, refuses to write plaintext credentials, supports an optional scrypt master passphrase lock with brute-force lockout and idle auto-lock, and ships with zero telemetry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is RemoFTP free and open-source?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. RemoFTP is 100% free and open-source under the MIT license, with no ads, no bundled installers, no accounts, and zero telemetry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I import my existing sites from FileZilla?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. RemoFTP includes an XXE-safe importer for FileZilla sitemanager.xml that preserves folder groups and immediately re-encrypts imported passwords into Windows DPAPI."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Git-aware FTP deployment work in RemoFTP?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "RemoFTP tracks the lastDeployedCommit SHA per host and scopes every scan strictly to user-defined folder pairs. It separates committed-but-unsynced files, uncommitted edits, untracked files, remote changes, and conflicts, letting you deploy only committed files in one click with pre-overwrite backup snapshots."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #070a12;
+      --bg-2: #0d1323;
+      --surface: rgba(15, 23, 42, 0.78);
+      --surface-solid: #101729;
+      --border: rgba(148, 163, 184, 0.18);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #22d3ee;
+      --accent-2: #6366f1;
+      --good: #10b981;
+      --warn: #f59e0b;
+      --bad: #f43f5e;
+      --shadow: 0 28px 70px rgba(0, 0, 0, 0.52);
+    }
+    [data-theme="light"] {
+      --bg: #f8fafc;
+      --bg-2: #eef2ff;
+      --surface: rgba(255, 255, 255, 0.88);
+      --surface-solid: #ffffff;
+      --border: rgba(15, 23, 42, 0.12);
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent-2: #4f46e5;
+      --shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse 68% 42% at 18% 0%, rgba(99, 102, 241, 0.22), transparent 60%),
+        radial-gradient(ellipse 58% 36% at 88% 8%, rgba(6, 182, 212, 0.18), transparent 55%),
+        var(--bg);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    html[lang="fa"] body { font-family: 'Vazirmatn', Tahoma, system-ui, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; direction: ltr; unicode-bidi: isolate; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
+
+    /* Nav */
+    header {
+      position: sticky; top: 0; z-index: 40;
+      backdrop-filter: blur(18px);
+      background: color-mix(in srgb, var(--bg) 78%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 11px; font-weight: 800; font-size: 19px; letter-spacing: -0.4px; }
+    .brand img { width: 34px; height: 34px; }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 14px; color: var(--muted); }
+    .nav-links a:hover { color: var(--text); }
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
+    .chip-btn {
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      border-radius: 10px; padding: 7px 12px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .chip-btn:hover { border-color: var(--accent); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 12px; font-weight: 700; font-size: 15px;
+      transition: transform .15s ease, box-shadow .15s ease; cursor: pointer; border: 1px solid transparent;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(95deg, var(--accent-2), var(--accent));
+      color: #fff; box-shadow: 0 12px 32px rgba(6, 182, 212, 0.25);
+    }
+    .btn-ghost { background: var(--surface); border-color: var(--border); color: var(--text); }
+    .btn-sm { padding: 8px 14px; font-size: 13px; border-radius: 10px; }
+
+    /* Hero */
+    .hero { padding: 74px 0 46px; text-align: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 700;
+      background: rgba(16, 185, 129, 0.13); border: 1px solid rgba(16, 185, 129, 0.36); color: #34d399;
+      margin-bottom: 22px;
+    }
+    [data-theme="light"] .eyebrow { color: #047857; }
+    h1 {
+      font-size: clamp(2.4rem, 5.4vw, 4.35rem);
+      font-weight: 900; letter-spacing: -1.8px; line-height: 1.07; max-width: 920px; margin: 0 auto;
+    }
+    .grad {
+      background: linear-gradient(95deg, #818cf8 0%, #38bdf8 50%, #22d3ee 100%);
+      -webkit-background-clip: text; color: transparent;
+    }
+    .hero p.lead {
+      max-width: 710px; margin: 20px auto 30px; font-size: clamp(1rem, 2vw, 1.2rem); color: var(--muted);
+    }
+    .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .hero-meta {
+      margin-top: 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 18px;
+      font-size: 13px; color: var(--muted);
+    }
+
+    /* Interactive Preview */
+    .showcase {
+      margin: 42px auto 0; max-width: 1080px; border-radius: 22px; padding: 14px;
+      background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow);
+    }
+    .preview-tabs { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 12px; }
+    .ptab {
+      padding: 8px 16px; border-radius: 10px; border: 1px solid var(--border);
+      background: transparent; color: var(--muted); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .ptab.active { background: linear-gradient(95deg, var(--accent-2), var(--accent)); color: #fff; border-color: transparent; }
+    .preview-frame img { width: 100%; height: auto; border-radius: 14px; display: block; border: 1px solid var(--border); }
+
+    /* Sections */
+    section { padding: 72px 0; }
+    .sec-head { text-align: center; max-width: 680px; margin: 0 auto 44px; }
+    .sec-head h2 { font-size: clamp(1.75rem, 3.2vw, 2.55rem); font-weight: 800; letter-spacing: -0.8px; }
+    .sec-head p { margin-top: 10px; color: var(--muted); font-size: 16px; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 24px;
+      transition: border-color .15s ease, transform .15s ease;
+    }
+    .card:hover { border-color: rgba(34, 211, 238, 0.45); transform: translateY(-2px); }
+    .icon-box {
+      width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; font-size: 20px;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.22), rgba(6, 182, 212, 0.18));
+      border: 1px solid rgba(56, 189, 248, 0.28); margin-bottom: 14px;
+    }
+    .card h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
+    .card p { font-size: 14.5px; color: var(--muted); }
+
+    /* Table */
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
+    table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 620px; }
+    th, td { padding: 14px 18px; text-align: start; border-bottom: 1px solid var(--border); }
+    th { font-size: 13px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--muted); background: var(--surface-solid); }
+    tr:last-child td { border-bottom: none; }
+    td.center, th.center { text-align: center; }
+
+    /* Code box */
+    .code-box {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      background: var(--surface-solid); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px 18px; font-size: 13.5px; margin-top: 14px; overflow-x: auto;
+    }
+
+    /* FAQ */
+    .faq { max-width: 820px; margin: 0 auto; display: grid; gap: 12px; }
+    details {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px;
+    }
+    summary { font-weight: 700; cursor: pointer; font-size: 15.5px; list-style: none; display: flex; justify-content: space-between; }
+    summary::after { content: '+'; color: var(--accent); font-size: 20px; line-height: 1; }
+    details[open] summary::after { content: '−'; }
+    details p { margin-top: 10px; color: var(--muted); font-size: 14.5px; }
+
+    /* Download band */
+    .dl-band {
+      background: linear-gradient(125deg, rgba(99, 102, 241, 0.2), rgba(6, 182, 212, 0.16));
+      border: 1px solid rgba(56, 189, 248, 0.3); border-radius: 26px; padding: 48px 28px; text-align: center;
+    }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 36px 0 48px; color: var(--muted); font-size: 13.5px;
+    }
+    .foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .foot-links a:hover { color: var(--text); }
+
+    @media (max-width: 820px) {
+      .nav-links { display: none; }
+      .hero { padding-top: 46px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="#top" class="brand">
+        <img src="assets/logo.svg" alt="RemoFTP logo" width="34" height="34" />
+        <span>RemoFTP</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#security" data-i18n="nav_security">Security</a>
+        <a href="#compare" data-i18n="nav_compare">Compare</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="https://github.com/remoftp/remoftp" rel="noopener">GitHub</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="chip-btn" id="langBtn" type="button" aria-label="Switch language">فارسی</button>
+        <button class="chip-btn" id="themeBtn" type="button" aria-label="Toggle theme">☀</button>
+        <a class="btn btn-primary btn-sm" href="https://github.com/remoftp/remoftp/releases/latest" rel="noopener" data-i18n="nav_download">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="eyebrow" data-i18n="eyebrow">● Open-Source MIT · Windows DPAPI Vault · Zero Telemetry</div>
+      <h1>
+        <span data-i18n="hero_t1">Modern FTP, FTPS &amp; SFTP.</span><br />
+        <span class="grad" data-i18n="hero_t2">Zero-Plaintext. Git-Aware.</span>
+      </h1>
+      <p class="lead" data-i18n="hero_sub">
+        A fast, security-first Windows desktop client built to replace FileZilla and WinSCP — with folder-pair smart sync, 1-click Undo snapshots, TLS/SSH pinning, and bilingual EN/FA RTL design.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/remoftp/remoftp/releases/latest" rel="noopener" data-i18n="cta_download">Download for Windows (x64)</a>
+        <a class="btn btn-ghost" href="https://github.com/remoftp/remoftp" rel="noopener" data-i18n="cta_source">View Source on GitHub</a>
+      </div>
+      <div class="hero-meta">
+        <span>v1.0.0 · NSIS Setup &amp; Portable EXE</span>
+        <span>SHA-256 Verified Releases</span>
+        <span>Windows 10 / 11 x64</span>
+      </div>
+
+      <div class="showcase">
+        <div class="preview-tabs" role="tablist" aria-label="App screenshots">
+          <button class="ptab active" type="button" data-img="assets/preview-overview.png" data-alt="RemoFTP Host Overview showing Git-aware folder pairs" data-i18n="tab_overview">Host Overview</button>
+          <button class="ptab" type="button" data-img="assets/preview-security.png" data-alt="RemoFTP Security Center showing DPAPI vault and audit log" data-i18n="tab_security">Security Center</button>
+          <button class="ptab" type="button" data-img="assets/preview-explorer.png" data-alt="RemoFTP Dual-Pane Explorer and Unified Diff view" data-i18n="tab_explorer">Dual Explorer &amp; Diff</button>
+        </div>
+        <div class="preview-frame">
+          <img id="previewImg" src="assets/preview-overview.png" width="1200" height="760" alt="RemoFTP Host Overview showing Git-aware folder pairs" />
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="wrap">
+      <div class="sec-head">
+        <h2 data-i18n="feat_h2">Built for modern deployment workflows</h2>
+        <p data-i18n="feat_p">Everything legacy FTP clients missed — without bloat, ads, or guesswork.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-box">🌿</div>
+          <h3 data-i18n="f1_t">Git-Aware Deployment</h3>
+          <p data-i18n="f1_p">Tracks lastDeployedCommit per host. Instantly separates committed-unsynced, modified, staged, untracked, remote-changed, and conflict files.</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">📂</div>
+          <h3 data-i18n="f2_t">Folder-Pair Scoped Sync</h3>
+          <p data-i18n="f2_p">Never accidentally scan or overwrite an entire host. Every scan, push, pull, mirror, or two-way sync stays strictly within your chosen folder pairs.</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">↩️</div>
+          <h3 data-i18n="f3_t">1-Click Undo Snapshots</h3>
+          <p data-i18n="f3_p">Automatically backs up the previous remote file before any overwrite or delete (with exact folder-pair path metadata) for instant rollback.</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">🔍</div>
+          <h3 data-i18n="f4_t">Unified Remote &amp; Git Diff</h3>
+          <p data-i18n="f4_p">Compare local files line-by-line against the live server or Git HEAD before uploading. Full support for newer/older/size/rename/skip policies.</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">⚡</div>
+          <h3 data-i18n="f5_t">Dual-Pane Explorer &amp; Live Edit</h3>
+          <p data-i18n="f5_p">Classic side-by-side pane power with CHMOD editor, filters, atomic .part downloads, FTP mutex serialization, and executable-safe Live Edit.</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">🌍</div>
+          <h3 data-i18n="f6_t">Bilingual EN / فارسی RTL</h3>
+          <p data-i18n="f6_p">First-class English (LTR) and Persian (RTL) interface with Obsidian Dark &amp; Porcelain Light themes. Paths, hashes, and diffs always stay crisp LTR monospace.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="security" class="wrap">
+      <div class="sec-head">
+        <h2 data-i18n="sec_h2">Zero-plaintext security by architecture</h2>
+        <p data-i18n="sec_p">Audited trust boundaries from OS vault storage down to transport verification and IPC guards.</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3 data-i18n="s1_t">Windows DPAPI Vault + Master Auto-Lock</h3>
+          <p data-i18n="s1_p">All passwords and SSH key passphrases are encrypted via Windows DPAPI (safeStorage). Writes fail closed if OS encryption is unavailable. Optional scrypt (N=32768) lock adds brute-force exponential lockout and idle auto-lock (1–60 min).</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="s2_t">TLSv1.2+ &amp; SSH SHA-256 Pinning</h3>
+          <p data-i18n="s2_p">Self-signed FTPS certificates require interactive TOFU pinning with expiry warnings and post-connect TOCTOU verification. SFTP verifies SHA-256 host keys before credentials are sent and alerts loudly on MITM mismatches.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="s3_t">Hardened Electron Sandbox &amp; Strict CSP</h3>
+          <p data-i18n="s3_p">contextIsolation, sandbox, zero Node integration, header + build-time CSP with zero localhost access in production, all browser permissions denied, navigation locked to bundled index.html, and zero telemetry.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="s4_t">Sensitive Shield, Symlink &amp; Git Guards</h3>
+          <p data-i18n="s4_p">Blocks .env, private keys, .npmrc, .tfstate, and service-account JSON by default. Defends against symlink escapes, NTFS ADS, Windows device names, CR/LF FTP injection, untrusted .git/config execution, and XXE XML imports.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="compare" class="wrap">
+      <div class="sec-head">
+        <h2 data-i18n="cmp_h2">RemoFTP vs. FileZilla vs. WinSCP</h2>
+        <p data-i18n="cmp_p">See why developers switch to a security-first, Git-aware client.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="col_cap">Capability</th>
+              <th class="center">RemoFTP</th>
+              <th class="center">FileZilla</th>
+              <th class="center">WinSCP</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td data-i18n="c1">Enforced Zero-Plaintext OS Vault (DPAPI)</td><td class="center">✅</td><td class="center">⚠️ Base64</td><td class="center">⚠️ Optional</td></tr>
+            <tr><td data-i18n="c2">Git-Aware Deployment Tracking</td><td class="center">✅</td><td class="center">❌</td><td class="center">❌</td></tr>
+            <tr><td data-i18n="c3">Folder-Pair Scoped Smart Sync</td><td class="center">✅</td><td class="center">❌</td><td class="center">⚠️ Manual</td></tr>
+            <tr><td data-i18n="c4">1-Click Remote Undo Snapshots</td><td class="center">✅</td><td class="center">❌</td><td class="center">❌</td></tr>
+            <tr><td data-i18n="c5">Built-in Remote &amp; Git Text Diff</td><td class="center">✅</td><td class="center">❌</td><td class="center">❌</td></tr>
+            <tr><td data-i18n="c6">Sensitive File Shield (.env, *.key)</td><td class="center">✅</td><td class="center">❌</td><td class="center">❌</td></tr>
+            <tr><td data-i18n="c7">Dual-Layer PROD Confirmation Guard</td><td class="center">✅</td><td class="center">❌</td><td class="center">❌</td></tr>
+            <tr><td data-i18n="c8">Open-Source MIT · Zero Telemetry / Ads</td><td class="center">✅</td><td class="center">⚠️ Bundled*</td><td class="center">✅ GPLv3</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="faq" class="wrap">
+      <div class="sec-head">
+        <h2 data-i18n="faq_h2">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary data-i18n="q1">Is RemoFTP safer than FileZilla for storing FTP passwords?</summary>
+          <p data-i18n="a1">Yes. FileZilla stores passwords in Base64 XML by default, which anyone can decode in one second. RemoFTP enforces Windows DPAPI encryption via Electron safeStorage, refuses plaintext fallback, supports an optional scrypt master lock with brute-force lockout, and sends zero telemetry.</p>
+        </details>
+        <details>
+          <summary data-i18n="q2">Can I migrate my saved hosts from FileZilla?</summary>
+          <p data-i18n="a2">Yes. Click Import FileZilla inside RemoFTP to safely parse sitemanager.xml (XXE-free), preserve folder groups, and encrypt every password straight into Windows DPAPI.</p>
+        </details>
+        <details>
+          <summary data-i18n="q3">Does RemoFTP support FTPS and SFTP with SSH keys?</summary>
+          <p data-i18n="a3">Yes. RemoFTP supports plain FTP, FTPS Explicit, FTPS Implicit (TLSv1.2+ with certificate pinning), and SFTP with password, SSH private key (+ passphrase), or Windows OpenSSH Agent.</p>
+        </details>
+        <details>
+          <summary data-i18n="q4">How do I verify my Windows download?</summary>
+          <p data-i18n="a4">Every GitHub Release includes SHA256SUMS.txt generated automatically in CI. Compare it with PowerShell Get-FileHash before running the installer or portable EXE.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="dl-band">
+        <h2 style="font-size:clamp(1.7rem,3vw,2.4rem);font-weight:900;" data-i18n="dl_h2">Ready to sync with certainty?</h2>
+        <p style="color:var(--muted);margin:10px auto 24px;max-width:560px;" data-i18n="dl_p">Download the latest Windows x64 installer or portable executable with SHA-256 verification checksums.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/remoftp/remoftp/releases/latest" rel="noopener" data-i18n="dl_btn">Get RemoFTP v1.0.0</a>
+          <a class="btn btn-ghost" href="https://github.com/remoftp/remoftp/blob/main/SECURITY.md" rel="noopener" data-i18n="dl_sec">Read SECURITY.md</a>
+        </div>
+        <div class="code-box mono" style="max-width:680px;margin:24px auto 0;">
+          <code id="hashCmd">Get-FileHash .\RemoFTP-1.0.0-setup-x64.exe -Algorithm SHA256</code>
+          <button class="chip-btn" type="button" id="copyBtn">Copy</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div><strong>RemoFTP</strong> · MIT Open-Source · Built by <a href="https://remoteam.ir/remoftp.html" style="color:var(--accent);">RemoTeam</a> &amp; <a href="https://nimaebrahimi.ir/projects/remoftp.html" style="color:var(--accent);">Nima Ebrahimi</a></div>
+      <div class="foot-links">
+        <a href="https://github.com/remoftp/remoftp" rel="noopener">GitHub</a>
+        <a href="https://github.com/remoftp/remoftp/blob/main/SECURITY.md" rel="noopener">Security</a>
+        <a href="https://github.com/remoftp/remoftp/blob/main/README.fa.md" rel="noopener">مستندات فارسی</a>
+        <a href="llms.txt">llms.txt</a>
+        <a href="sitemap.xml">sitemap.xml</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const fa = {
+      nav_features: 'امکانات', nav_security: 'امنیت', nav_compare: 'مقایسه', nav_faq: 'سوالات متداول', nav_download: 'دانلود',
+      eyebrow: '● متن‌باز MIT · گاوصندوق DPAPI ویندوز · صفر تله‌متری',
+      hero_t1: 'کلاینت مدرن FTP، FTPS و SFTP.',
+      hero_t2: 'صفر متن‌ساده. آگاه به گیت.',
+      hero_sub: 'اپلیکیشن دسکتاپ سریع، امن و متن‌باز برای ویندوز جهت جایگزینی FileZilla و WinSCP — با سینک هوشمند جفت‌پوشه، Rollback یک‌کلیک، پین کردن TLS/SSH و رابط دوزبانه فارسی و انگلیسی.',
+      cta_download: 'دانلود برای ویندوز (x64)', cta_source: 'مشاهده سورس در گیتهاب',
+      tab_overview: 'نمای کلی هاست', tab_security: 'مرکز امنیت', tab_explorer: 'اکسپلورر دوپنله و Diff',
+      feat_h2: 'ساخته‌شده برای دیپلوی مدرن', feat_p: 'همه چیزهایی که کلاینت‌های قدیمی FTP کم داشتند — بدون تبلیغات و پیچیدگی اضافی.',
+      f1_t: 'دیپلوی هوشمند با Git', f1_p: 'آخرین کامیت دیپلوی‌شده هر هاست را نگه می‌دارد و فایل‌های کامیت‌شده سینک‌نشده، ویرایش‌شده، جدید، ریموت و تداخل را تفکیک می‌کند.',
+      f2_t: 'سینک محدود به جفت‌پوشه', f2_p: 'هیچ‌وقت کل هاست را کورکورانه اسکن نمی‌کند؛ هر سینک دقیقاً در محدوده پوشه‌های انتخاب‌شده شما اجرا می‌شود.',
+      f3_t: 'بکاپ و Rollback یک‌کلیک', f3_p: 'قبل از هر بازنویسی یا حذف ریموت، نسخه قبلی را با مسیر دقیق جفت‌پوشه ذخیره می‌کند تا با یک کلیک برگردانید.',
+      f4_t: 'مقایسه Diff داخلی', f4_p: 'تفاوت فایل محلی با هاست یا Git HEAD را خط‌به‌خط ببینید و از تمام سیاست‌های برخورد فایل تکراری استفاده کنید.',
+      f5_t: 'اکسپلورر دوپنله و Live Edit', f5_p: 'مدیریت کنارهم لوکال و ریموت، CHMOD، دانلود اتمیک .part، صف‌بندی امن FTP و ویرایش زنده امن (بدون اجرای فایل خطرناک).',
+      f6_t: 'دوزبانه واقعی EN / فارسی RTL', f6_p: 'رابط کاربری فارسی (RTL) و انگلیسی (LTR) با تم تیره Obsidian و روشن Porcelain. مسیرها و هش‌ها همیشه خوانا و LTR هستند.',
+      sec_h2: 'امنیت صفر متن‌ساده از پایه', sec_p: 'حفاظت واقعی در تمام لایه‌ها از ذخیره‌سازی سیستم‌عامل تا تأیید هویت سرور و IPC.',
+      s1_t: 'گاوصندوق DPAPI ویندوز + قفل خودکار', s1_p: 'تمامی رمزها با Windows DPAPI رمزنگاری می‌شوند و ذخیره متن ساده رد می‌شود. رمز مادر اختیاری scrypt (N=32768) دارای قفل ضد Brute-Force و Auto-Lock است.',
+      s2_t: 'پین کردن TLSv1.2+ و SSH SHA-256', s2_p: 'گواهی‌های Self-Signed نیاز به تأیید TOFU و بررسی مجدد TOCTOU دارند و در تغییر کلید سرور (MITM) هشدار فوری نمایش داده می‌شود.',
+      s3_t: 'سندباکس Electron و CSP سخت‌گیرانه', s3_p: 'بدون nodeIntegration، با contextIsolation و sandbox، سیاست CSP بدون دسترسی localhost در نسخه نهایی، رد همه مجوزها و صفر تله‌متری.',
+      s4_t: 'سپر فایل حساس و محافظ Symlink / Git', s4_p: 'جلوگیری پیش‌فرض از آپلود .env، کلیدهای خصوصی، .npmrc و .tfstate. مسدودسازی Symlink Escape، نام‌های رزروشده ویندوز، تزریق CR/LF و XXE.',
+      cmp_h2: 'مقایسه RemoFTP با FileZilla و WinSCP', cmp_p: 'ببینید چرا توسعه‌دهندگان به یک کلاینت امن و آگاه به گیت مهاجرت می‌کنند.',
+      col_cap: 'قابلیت',
+      c1: 'گاوصندوق اجباری سیستم‌عامل (DPAPI)', c2: 'ردیابی دیپلوی بر اساس Git', c3: 'سینک هوشمند جفت‌پوشه',
+      c4: 'بکاپ و Rollback یک‌کلیک ریموت', c5: 'Diff داخلی فایل با ریموت و Git', c6: 'سپر فایل‌های حساس (.env و کلیدها)',
+      c7: 'گارد تأیید دو‌لایه سرور PROD', c8: 'متن‌باز MIT · صفر تله‌متری و تبلیغات',
+      faq_h2: 'سوالات متداول',
+      q1: 'آیا RemoFTP از FileZilla امن‌تر است؟', a1: 'بله. FileZilla رمزها را به‌صورت Base64 ذخیره می‌کند که فوراً قابل رمزگشایی است. RemoFTP از Windows DPAPI استفاده می‌کند، ذخیره متن‌ساده را رد می‌کند و هیچ تله‌متری ارسال نمی‌کند.',
+      q2: 'آیا می‌توانم هاست‌های FileZilla را منتقل کنم؟', a2: 'بله. با ایمپورت امن sitemanager.xml (ضد XXE) تمام دسته‌بندی‌ها حفظ شده و رمزها مستقیماً در DPAPI رمزنگاری می‌شوند.',
+      q3: 'آیا از FTPS و SFTP با کلید SSH پشتیبانی می‌شود؟', a3: 'بله. از FTP، FTPS Explicit/Implicit (TLSv1.2+) و SFTP با رمز، کلید خصوصی SSH و OpenSSH Agent پشتیبانی می‌کند.',
+      q4: 'چطور سلامت فایل دانلودی را بررسی کنم؟', a4: 'همراه هر انتشار فایل SHA256SUMS.txt ارائه می‌شود که می‌توانید آن را با دستور PowerShell بررسی کنید.',
+      dl_h2: 'آماده سینک با اطمینان کامل هستید؟', dl_p: 'آخرین نسخه نصبی و قابل‌حمل ویندوز x64 را همراه هش SHA-256 دریافت کنید.',
+      dl_btn: 'دریافت RemoFTP v1.0.0', dl_sec: 'مطالعه SECURITY.md'
+    };
+    const en = {};
+    document.querySelectorAll('[data-i18n]').forEach(el => { en[el.dataset.i18n] = el.textContent; });
+
+    const langBtn = document.getElementById('langBtn');
+    const setLang = (lang) => {
+      const isFa = lang === 'fa';
+      document.documentElement.lang = isFa ? 'fa' : 'en';
+      document.documentElement.dir = isFa ? 'rtl' : 'ltr';
+      const dict = isFa ? fa : en;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        if (dict[el.dataset.i18n]) el.textContent = dict[el.dataset.i18n];
+      });
+      langBtn.textContent = isFa ? 'EN' : 'فارسی';
+      localStorage.setItem('remoftp-lang', lang);
+    };
+    langBtn.addEventListener('click', () => setLang(document.documentElement.lang === 'fa' ? 'en' : 'fa'));
+    if (location.hash === '#fa' || localStorage.getItem('remoftp-lang') === 'fa') setLang('fa');
+
+    const themeBtn = document.getElementById('themeBtn');
+    const setTheme = (t) => {
+      document.documentElement.dataset.theme = t;
+      themeBtn.textContent = t === 'light' ? '🌙' : '☀';
+      localStorage.setItem('remoftp-theme', t);
+    };
+    themeBtn.addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'));
+    if (localStorage.getItem('remoftp-theme') === 'light') setTheme('light');
+
+    const pImg = document.getElementById('previewImg');
+    document.querySelectorAll('.ptab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.ptab').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        pImg.src = btn.dataset.img;
+        pImg.alt = btn.dataset.alt;
+      });
+    });
+
+    document.getElementById('copyBtn').addEventListener('click', async () => {
+      await navigator.clipboard.writeText(document.getElementById('hashCmd').textContent);
+      const b = document.getElementById('copyBtn');
+      b.textContent = '✓';
+      setTimeout(() => b.textContent = 'Copy', 1500);
+    });
+  </script>
+</body>
+</html>

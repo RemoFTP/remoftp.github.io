@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://remoftp.github.io/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remoftp.github.io/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://remoftp.github.io/#fa" />
+    <image:image>
+      <image:loc>https://remoftp.github.io/assets/banner.png</image:loc>
+      <image:title>RemoFTP — Zero-Plaintext Git-Aware FTP/FTPS/SFTP Client</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://remoftp.github.io/llms.txt</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://remoftp.github.io/llms-full.txt</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>

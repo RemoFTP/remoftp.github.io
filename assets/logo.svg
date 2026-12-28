@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0E1324"/>
+      <stop offset="0.5" stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#091526"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="24%" cy="18%" r="58%">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="82%" cy="84%" r="56%">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arc" x1="56" y1="196" x2="200" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#818CF8"/>
+      <stop offset="0.55" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="128" y1="84" x2="128" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="236" height="236" rx="58" fill="url(#bg)"/>
+  <rect x="10" y="10" width="236" height="236" rx="58" fill="url(#g1)"/>
+  <rect x="10" y="10" width="236" height="236" rx="58" fill="url(#g2)"/>
+  <rect x="12" y="12" width="232" height="232" rx="56" stroke="#93C5FD" stroke-opacity="0.28" stroke-width="2"/>
+
+  <!-- Top sync arc + arrow -->
+  <path d="M74 102 A64 64 0 0 1 186 96" stroke="url(#arc)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M167 74 L193 99 L158 106" stroke="#22D3EE" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Bottom sync arc + arrow -->
+  <path d="M182 154 A64 64 0 0 1 70 160" stroke="url(#arc)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M89 182 L63 157 L98 150" stroke="#818CF8" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Zero-plaintext security shield core -->
+  <path d="M128 84 L160 97 V126 C160 148 146 164 128 173 C110 164 96 148 96 126 V97 Z" fill="#0F172A" fill-opacity="0.88" stroke="url(#shield)" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="117" y="125" width="22" height="19" rx="5" fill="#22D3EE"/>
+  <path d="M121 125 V119 A7 7 0 0 1 135 119 V125" stroke="#E0F2FE" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
