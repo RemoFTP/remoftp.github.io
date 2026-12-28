@@ -2,7 +2,7 @@
   "name": "RemoFTP",
   "short_name": "RemoFTP",
   "description": "Zero-plaintext, open-source, Git-aware FTP/FTPS/SFTP client for Windows.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#070a12",
   "theme_color": "#080c16",
