@@ -40,4 +40,4 @@ RemoFTP is a free, open-source (MIT) desktop FTP / FTPS / SFTP client for Window
 - Latest Release: https://github.com/remoftp/remoftp/releases/latest
 - Security Policy: https://github.com/remoftp/remoftp/blob/main/SECURITY.md
 - RemoTeam Showcase: https://remoteam.ir/remoftp.html
-- Developer Showcase: https://nimaebrahimi.ir/projects/remoftp.html
+- Developer Showcase: https://nimaebrahimi.ir/en/
